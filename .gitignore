@@ -1,0 +1,7 @@
+models/
+venv/
+hasil_output/
+VISUAL_MEMORY/
+__pycache__/
+*.npy
+*.csv
